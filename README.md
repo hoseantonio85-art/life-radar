@@ -4,7 +4,7 @@
 
 ## Открыть
 
-- [Веб-прототип](https://hoseantonio85-art.github.io/life-radar/prototype/) — v0.1; требуется первичное включение GitHub Pages.
+- [Веб-прототип](https://hoseantonio85-art.github.io/life-radar/prototype/) — v0.2; требуется первичное включение GitHub Pages.
 - [Исходный HTML](prototype/index.html)
 - [План разработки](docs/ROADMAP.md)
 - [Releases](https://github.com/hoseantonio85-art/life-radar/releases) — будущие подписанные APK.
